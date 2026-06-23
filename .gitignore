@@ -1,54 +1,101 @@
-# http://www.gnu.org/software/automake
+ <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BISCUIT AI SAAS FINAL</title>
+</head>
 
-Makefile.in
-/ar-lib
-/mdate-sh
-/py-compile
-/test-driver
-/ylwrap
-.deps/
-.dirstamp
+<body style="font-family:Arial;background:#f4f4f4;text-align:center;padding:20px;">
 
-# http://www.gnu.org/software/autoconf
+<h2>🚀 BISCUIT AI SAAS PLATFORM</h2>
+<p>🔥 FINAL FREE AI SYSTEM (No Server Needed)</p>
 
-autom4te.cache
-/autoscan.log
-/autoscan-*.log
-/aclocal.m4
-/compile
-/config.cache
-/config.guess
-/config.h.in
-/config.log
-/config.status
-/config.sub
-/configure
-/configure.scan
-/depcomp
-/install-sh
-/missing
-/stamp-h1
+<hr>
 
-# https://www.gnu.org/software/libtool/
+<!-- 🔐 LOGIN -->
+<h3>🔐 Simple Login</h3>
 
-/libtool
-/ltmain.sh
-.libs/
+<input id="user" placeholder="Username" style="padding:10px;width:80%;"><br><br>
+<input id="pass" type="password" placeholder="Password" style="padding:10px;width:80%;"><br><br>
 
-# http://www.gnu.org/software/texinfo
+<button onclick="login()">Login</button>
 
-/texinfo.tex
+<p id="loginStatus"></p>
 
-# http://www.gnu.org/software/m4/
+<hr>
 
-m4/libtool.m4
-m4/ltoptions.m4
-m4/ltsugar.m4
-m4/ltversion.m4
-m4/lt~obsolete.m4
+<!-- 🤖 AI CHAT -->
+<h3>🤖 AI CHAT SYSTEM</h3>
 
-# Generated Makefile
-# (meta build system like autotools,
-# can automatically generate from config.status script
-# (which is called by configure script))
-Makefile
+<input id="msg" placeholder="Ask AI..." style="padding:10px;width:80%;">
+<button onclick="send()">Send</button>
+
+<p id="out"></p>
+
+<hr>
+
+<!-- 🧩 BOT GENERATOR -->
+<h3>🧠 BOT GENERATOR</h3>
+
+<input id="botname" placeholder="Bot Name" style="padding:10px;width:80%;"><br><br>
+<button onclick="generate()">Generate Bot Code</button>
+
+<pre id="code" style="text-align:left;background:#fff;padding:10px;"></pre>
+
+<script>
+
+let logged = false;
+
+// 🔐 LOGIN SYSTEM (FREE LOCAL)
+function login(){
+  let u=document.getElementById("user").value;
+  let p=document.getElementById("pass").value;
+
+  if(u==="admin" && p==="1234"){
+    logged=true;
+    document.getElementById("loginStatus").innerText="✅ Logged in as Admin";
+  }else{
+    document.getElementById("loginStatus").innerText="❌ Wrong Login";
+  }
+}
+
+// 🧠 SMART AI (NO API - FREE LOGIC)
+function brain(t){
+  t=t.toLowerCase();
+
+  if(t.includes("hi")) return "👋 Hello! I am BISCUIT FINAL AI";
+  if(t.includes("instagram")) return "📸 https://instagram.com/pasindu5598";
+  if(t.includes("youtube")) return "▶️ https://youtube.com/@pasya";
+  if(t.includes("contact")) return "📞 +94 75 957 0743";
+
+  return "🤖 AI ready (upgrade to API for real intelligence)";
+}
+
+// 🤖 CHAT
+function send(){
+  let t=document.getElementById("msg").value;
+  document.getElementById("out").innerText = brain(t);
+}
+
+// 🧩 BOT GENERATOR (SAAS FEATURE)
+function generate(){
+
+  if(!logged){
+    alert("Login required!");
+    return;
+  }
+
+  let name=document.getElementById("botname").value;
+
+  let code=`
+<!DOCTYPE html>
+<html>
+<head>
+<title>${name} Bot</title>
+</head>
+
+<body style="font-family:Arial;text-align:center;padding:20px;">
+
+<h2>🤖 ${name} AI BOT</h2>
+
+<input id="m
